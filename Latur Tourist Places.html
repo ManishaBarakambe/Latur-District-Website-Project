@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Latur Tourist Places</title>
+	<link rel="stylesheet" href="styles.css">
+</head>
+<style>
+ body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: peachpuff
+        }
+        
+        header {
+            background: linear-gradient(white,pink);
+            color: #fff;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px;
+        }
+        
+        .tourist-places-intro {
+            background-color: maroon;
+            padding: 20px;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tourist-places-cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        
+        .card {
+            flex-basis: 20%;
+            margin: 10px 5px;
+            background-color: #fff;
+            padding: 15px;
+            height: 350px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.5s;
+        }
+        
+        .card:hover {
+            transform: scale(1.1);
+        }
+        
+        .card-image {
+            overflow: hidden;
+        }
+        
+        .card-image img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+        
+        .card-image img:hover {
+            transform: scale(1.2);
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .card-content h2 {
+            margin-top: 10px;
+        }
+        
+        .card-content p {
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 768px) {
+	.place {
+		width: 200px;
+	}
+}
+
+@media (max-width: 480px) {
+	.place {
+		width: 150px;
+	}
+}
+
+</style>
+
+<body>
+    <header>
+        <nav>
+            <section class="tourist-places-intro">
+                <h2>Explore Latur's Tourist Places</h2>
+                <h1><p>Discover the hidden gems of Latur.</p></h1>
+            </section>
+        </nav>
+    </header>
+    <main>
+        <section class="tourist-places-cards">
+            <div class="card">
+                <div class="card-image">
+                    <img src="data:image/jpeg;base64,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" alt="Ausa Fort">
+                </div>
+                <div class="card-content">
+                    <h2>Ausa Fort</h2>
+                    <p>A historic fort with stunning architecture.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/bfi_thumb/2018031461-e1521023401880-olw7575im9kycnut85d2k2c0ltuiv3f6717bglegw2.jpg" alt="Kharosa Caves">
+                </div>
+                <div class="card-content">
+                    <h2>Kharosa Caves</h2>
+                    <p>kharosa caves have a total number of 12 caves .</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/bfi_thumb/2018031445-olw7575im9kycnut85d2k2c0ltuiv3f6717bglegw2.jpg" alt="Vrundavan Park Chakur">
+                </div>
+                <div class="card-content">
+                    <h2>Vrundavan Park Chakur</h2>
+                    <p>This place is popular for a Lord Shiva Temple and an amusement park.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/2018/03/2018031954-300x225.jpg" alt="Buddha Garden Temple">
+                </div>
+                <div class="card-content">
+                    <h2>Buddha Garden Temple</h2>
+                    <p>Buddha Garden Temple Kanheri Rd, Narayan Nagar, Latur.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://cdn.s3waas.gov.in/s317e62166fc8586dfa4d1bc0e1742c08b/uploads/2018/03/2018031968-300x200.jpg" alt="Shri Keshav Balaji Temple">
+                </div>
+                <div class="card-content">
+                    <h2>Shri Keshav Balaji Temple</h2>
+                    <p>Shri Keshav Balaji Temple is built in the city of Ausa located near Latur. </p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://th.bing.com/th/id/OIP.taxm6ibOehc66USqXWf5SgHaFj?w=207&h=180&c=7&r=0&o=5&pid=1.7" alt="Shri virat Hanuman Temple">
+                </div>
+                <div class="card-content">
+                    <h2>Shri virat Hanuman Temple</h2>
+                    <p>This idol is neary 25 fit high.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="https://th.bing.com/th/id/OIP.A-z3G9PiC4I1rJC5SUiGBgHaHL?w=162&h=180&c=7&r=0&o=5&pid=1.7" alt="Jagdamba Mata Temple Ganjgolai">
+                </div>
+                <div class="card-content">
+                    <h2>Jagdamba Mata Temple Ganjgolai</h2>
+                    <p>Jagdamba Mata temple at Ganj golai was built in Rashtrakuta’s era. </p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <!-- Footer content -->
+    </footer>
+</body>
+</html>
+
+</html>

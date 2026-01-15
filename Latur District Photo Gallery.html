@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Latur District Photo Gallery</title>
+	<link rel="stylesheet" href="styles.css">
+    
+</head>
+
+<style>
+   body {
+	    font-family: sans-serif;
+	        margin: 0;
+	padding: 0;
+    background: linear-gradient(white,pink);
+	}
+		
+	.gallery-container {
+		display: flex;
+        flex-wrap: wrap;
+		justify-content: center;
+		padding: 20px;
+	}
+		
+		.gallery-col {
+			margin: 10px;
+			width: 30%;
+		}
+		
+		.gallery-col img {
+			width: 100%;
+			height: 200px;
+			object-fit: cover;
+			border-radius: 10px;
+			transition: transform 0.2s ease;
+		}
+		
+		.gallery-col img:hover {
+			transform: scale(1.1);
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+		}
+		
+		.gallery-col p {
+			margin-top: 10px;
+			font-size: 18px;
+			font-weight: bold;
+		}
+
+    
+    header {
+        background-color: darkgoldenrod;
+        color: black;
+        padding: 15px;
+        text-align: center;
+        
+    }
+    
+    nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: space-around;
+        font-size: 24px;
+    }
+    
+    nav li {
+        margin: 10px;
+    }
+    
+    nav a {
+        color: #fff;
+        text-decoration: none;
+    }
+    
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+    
+    .gallery-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .gallery-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .gallery-col {
+        margin: 10px;
+        width: 30%;
+    }
+    
+    .gallery-col img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+    }
+    
+    .gallery-col p {
+        margin-top: 10px;
+        font-size: 18px;
+        font-weight: bold;
+    }
+    
+    footer {
+        background-color: #333;
+        color: #fff;
+        padding: 20px;
+        text-align: center;
+        clear: both;
+    }
+    
+    </style>
+
+<body>
+	<header>
+		<nav>
+			<ul>
+				<li><a href="#">Home</a></li>
+				<li><a href="#">Photo Gallery</a></li>
+				<li><a href="#">Contact Us</a></li>
+			</ul>
+		</nav>
+	</header>
+	
+	<main>
+		<h1>Latur District Photo Gallery</h1>
+		<div class="gallery-container">
+			<div class="gallery-row">
+				<div class="gallery-col">
+					<img src="Latur Fort.jpg" alt="Latur Fort">
+					<p>Latur Fort</p>
+				</div>
+				<div class="gallery-col">
+					<img src="Sai Baba Mandir.jpg" alt="Sai Baba Mandir">
+					<p>Ushnamodal Temple</p>
+				</div>
+				<div class="gallery-col">
+					<img src="siddheshwar-temple.jpg" alt="Siddheshwar Temple">
+					<p>Siddheshwar Temple</p>
+				</div>
+			</div>
+			<div class="gallery-row">
+				<div class="gallery-col">
+					<img src="latur-park.jpg" alt="Latur Garden">
+					<p>Latur Garden</p>
+				</div>
+				<div class="gallery-col">
+					<img src="Killari Earthquakes.jpg" alt="Killari Earthquakes">
+					<p>Killari Earthquakes</p>
+				</div>
+				<div class="gallery-col">
+					<img src="Latur Cityscape.jpg" alt="Latur Cityscape">
+					<p>Latur Cityscape</p>
+				</div>
+			</div>
+		</div>
+	</main>
+	
+	<footer>
+		<p>&copy; 2024 Latur District Administration</p>
+	</footer>
+	
+	
+</body>
+</html>

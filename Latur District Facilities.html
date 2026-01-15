@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Latur District Facilities</title>
+	<link rel="stylesheet" href="facilities.css">
+</head>
+
+<style>
+    body {
+        font-family: sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background:linear-gradient(white,pink);
+    }
+    
+    header {
+        background: darkgoldenrod;
+        color: #fff;
+        padding: 1rem;
+    }
+    
+    header h1 {
+        text-align: center;
+        margin-bottom: 0.5rem;
+    }
+    
+    main {
+        padding: 2rem;
+    }
+    
+    .facility {
+        display: none;
+        background: #fff;
+        margin: 1rem 0;
+        padding: 1rem;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    
+    .facility.active {
+        display: block;
+    }
+    
+    .facility ul {
+        margin-top: 0.5rem;
+        list-style: none;
+        padding: 0;
+    }
+    
+    .facility ul li {
+        margin-bottom: 1rem;
+        font-size: 18px;
+    }
+    
+    .facility ul li img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        margin-right: 10px;
+        vertical-align: middle;
+    }
+    
+    footer {
+       
+        background: #333;
+        color: #fff;
+        text-align: center;
+        padding: 1rem;
+        position: relative;
+        bottom: 0;
+        width: 100%;
+    }
+    </style>
+
+<body>
+	<header>
+		<h1>Latur District Facilities</h1>
+	</header>
+	
+	<main>
+		<section id="educational" class="facility active">
+			<h2>Educational Facilities</h2>
+			<h4><p>Latur boasts several reputed educational institutions ranging from primary schools to higher education centers. Some notable ones include:</p></h4>
+			<ul>
+				<li>
+					<img src="https://th.bing.com/th?id=OIP.aWY-YNrUyNmiuYKmcqxJZwHaC5&w=349&h=136&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2" alt="Latur Vidyalaya">
+					Latur Vidyalaya
+				</li>
+				<li>
+					<img src="https://th.bing.com/th/id/OIP.X-P_PertEu7go38ZOF3vigHaFj?w=228&h=180&c=7&r=0&o=5&pid=1.7" alt="Latur Engineering College">
+					Latur Engineering College
+				</li>
+				<li>
+					<img src="https://th.bing.com/th?id=OIP.m1KLZKq9-zy_jidjehfaygHaE9&w=305&h=204&c=8&rs=1&qlt=90&o=6&pid=3.1&rm=2" alt="Govt. Arts and Science College">
+					Govt. Arts and Science College
+				</li>
+			</ul>
+		</section>
+		
+		<section id="medical" class="facility active">
+			<h2>Medical Facilities</h2>
+			<h4> <p>The district provides a range of medical services including hospitals, clinics, and specialized care centers:</p></h4>
+			<ul>
+				<li>
+					<img src="https://th.bing.com/th/id/OIP._lZ_V4ZHAIekgYhCMtPswwHaCw?w=344&h=130&c=7&r=0&o=5&pid=1.7" alt="Latur Hospital">
+					Latur Hospital
+				</li>
+				<li>
+					<img src="https://th.bing.com/th/id/OIP.8pZI-XXX4VbADFGRPUmjgQHaEE?w=308&h=180&c=7&r=0&o=5&pid=1.7" alt="Government Medical College">
+					Government Medical College
+				</li>
+				<li>
+					<img src="https://th.bing.com/th/id/OIP.6UIWERW0lA6G2bFNJ5tbIgAAAA?w=242&h=176&c=7&r=0&o=5&pid=1.7" alt="Primary Health Center">
+					Primary Health Center
+				</li>
+			</ul>
+		</section>
+		
+		<section id="government" class="facility active">
+			<h2>Government Facilities</h2>
+			<h4> <p>Government services are well-represented with various offices and institutions:</p></h4>
+			<ul>
+				<li>
+					<img src="data:image/jpeg;base64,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" alt="District Collectorate">
+					District Collectorate
+				</li>
+				<li>
+					<img src="https://th.bing.com/th/id/OIP.km_0PAvPKzvPXY949FeetwHaFj?w=222&h=180&c=7&r=0&o=5&pid=1.7" alt="Revenue Department">
+					Revenue Department
+				</li>
+				<li>
+					<img src="https://th.bing.com/th/id/OIP.N6L5RwQAE97Qj0P8Y4-NpAHaES?w=276&h=180&c=7&r=0&o=5&pid=1.7" alt="Public Works Department">
+					Public Works Department
+				</li>
+			</ul>
+		</section>
+	</main>
+	
+	<footer>
+		<p>&copy; 2024 Latur District. All rights reserved.</p>
+	</footer>
+	
+	<script>
+		document.addEventListener("DOMContentLoaded", () => {
+			document.querySelectorAll(".facility").forEach(facility => facility.classList.add("active"));
+		});
+	</script>
+</body>
+</html>
